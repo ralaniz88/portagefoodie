@@ -2,6 +2,10 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/directory",
+      "destination": "/api/seo?directory=1"
+    },
+    {
       "source": "/restaurants/:slug",
       "destination": "/api/seo?slug=:slug"
     },
@@ -50,7 +54,7 @@
   ],
   "functions": {
     "api/seo.js": {
-      "includeFiles": "restaurant.html"
+      "includeFiles": "{restaurant,directory}.html"
     }
   },
   "redirects": [
